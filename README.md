@@ -19,6 +19,10 @@ A fan-made Naruto character archive with searchable ninja profiles, responsive c
 - Loading, empty-state, retry, and missing-image fallbacks.
 - Respect reduced-motion preferences.
 
+## Deployment status
+
+The Vercel project is linked to this repository's `main` branch. Commits to `main` are intended to trigger automatic deployments. Verify the most recent deployment in the [Vercel dashboard](https://vercel.com/davidmstanleyjrs-projects/shinobidex-naruto).
+
 ## Screenshots
 
 Screenshots have **not yet been captured from a verified rendered browser session**. To avoid misrepresenting mockups as actual app screenshots, no fabricated screenshot images are included. Capture the live desktop and mobile site and save the files as `screenshots/desktop.png` and `screenshots/mobile.png`, then uncomment these Markdown lines:
